@@ -1,0 +1,4 @@
+interface:
+  display_name: "Фахверковый дом в Blender"
+  short_description: "Построй дом по плану и разрезу от цоколя до конька"
+  default_prompt: "Используй $fachwerk-construction, чтобы по участку и строительной фазе собрать и проверить фахверковый дом в Blender."

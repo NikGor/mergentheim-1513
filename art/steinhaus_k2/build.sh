@@ -1,0 +1,13 @@
+#!/bin/bash
+# Исходник и временный игровой экспорт. Не устанавливает постройку в город.
+set -euo pipefail
+src="$(dirname "$(realpath "$0")")"
+cd "$src/../.."
+work="$(realpath "${1:?Укажи рабочий каталог вне проекта}")"
+[[ "$work" != "$PWD" && "$work" != "$PWD/"* ]]
+mkdir -p "$work"
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1
+python="${XDG_CACHE_HOME:-$HOME/.cache}/hohenlohe1380/venv/bin/python"
+tools/heavy.sh nice -n 16 "$python" "$src/house.py" "$work"
+tools/heavy.sh nice -n 16 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$src/blender.py" -- "$work"
+tools/heavy.sh nice -n 16 "$python" "$src/check.py" "$work"

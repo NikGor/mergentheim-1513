@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="850" viewBox="0 0 1240 850">
+<title>Пролёт Б. Смещение верхней рамы, посадка полей, ворот и окна</title>
+<defs>
+ <pattern id="wood" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#be8860"/><path d="M0 10L10 0" stroke="#996947" stroke-width="1"/></pattern>
+ <pattern id="stone" width="31" height="16" patternUnits="userSpaceOnUse"><rect width="31" height="16" fill="#acb6b0"/><path d="M0 0H31M0 8H31M7 0V8M23 8V16" stroke="#808b83" stroke-width="1.5"/></pattern>
+ <style>text{font-family:DejaVu Sans,sans-serif;fill:#173737;font-size:19px}.h{font-weight:bold;font-size:24px}.small{font-size:17px}.red{fill:#953f21}.timber{fill:url(#wood);stroke:#593e2e;stroke-width:2}.guide{fill:none;stroke:#506a67;stroke-width:1.6}.zero{stroke:#943f26;stroke-width:2;stroke-dasharray:6 5}.clay{fill:#e2d4b8;stroke:#806e53;stroke-width:2}</style>
+</defs>
+<rect width="1240" height="850" fill="#f6f3eb"/>
+<text x="40" y="46" style="font-size:32px;font-weight:bold">Профиль Б   /   Ochsengasse 13</text>
+<text x="40" y="82">Глубина в мм. Улица справа →   Высоты условны. У каждого этажа свой ноль по стойке.</text>
+<path d="M40 104H1200 M605 127V770 M635 440H1200" class="guide"/>
+<text x="40" y="153" class="h">01   Вынос и опора</text>
+<text x="40" y="183" class="small">По вертикали совмещены два сечения.</text>
+<g class="timber">
+ <path d="M185 216H385V350H185Z"/>
+ <path d="M185 350H395V407H185Z"/>
+ <path d="M40 407H450V480H40Z"/>
+ <path d="M40 480H240V535H40Z"/>
+ <path d="M40 535H230V633H40Z"/>
+ <path d="M40 633H240V677H40Z"/>
+</g>
+<path d="M40 677H240L295 690V720L325 737V764H40Z" fill="url(#stone)" stroke="#586968" stroke-width="2"/>
+<path d="M230 206V766 M385 206V504" class="zero"/>
+<path d="M230 253H385M230 245V261M385 245V261" stroke="#fff9ee" stroke-width="2"/>
+<text x="260" y="242" style="font-weight:bold;fill:#fff">J = 155</text>
+<text class="red" x="400" y="288">Ноль верха</text>
+<text class="red" x="246" y="578">Ноль низа</text>
+<text x="405" y="386">+10 от верха</text>
+<text x="459" y="449">+65</text>
+<text x="255" y="517">+10 от низа</text>
+<text x="310" y="708">+65   цоколь</text>
+<text x="342" y="755">+95   подошва</text>
+<text x="57" y="451" style="font-weight:bold;fill:white">Балка</text>
+<text x="633" y="153" class="h">02   Край поля и косяк ворот</text>
+<text x="633" y="183" class="small">Горизонтальный срез. Здесь улица сверху ↑</text>
+<path d="M639 267H800L825 285V396H639Z" class="clay"/>
+<path d="M825 239H991V396H825Z" class="timber"/>
+<path d="M991 368H1016V400H991Z" class="timber"/>
+<path d="M991 400H1190V425H991Z" fill="#72533d" stroke="#432e22" stroke-width="2"/>
+<path class="zero" d="M634 265H1193"/>
+<path class="guide" d="M774 226L813 276M1015 385L1033 355H1188"/>
+<text x="638" y="222">до −20 у края</text>
+<text x="840" y="222">+26 косяк</text>
+<text x="654" y="315">−2</text><text x="654" y="343">Середина</text>
+<text x="1026" y="294">0 по стойке</text>
+<text x="1031" y="345">−103 упор</text>
+<text x="1029" y="391">−135 полотно</text>
+<text x="633" y="484" class="h">03   Окно верхнего этажа</text>
+<path class="timber" d="M659 565H798V666H659Z M659 666H798L874 676V704L842 731H764V711H659Z M659 711H764V766H659Z"/>
+<path d="M846 565H863V652H846Z" fill="#70513e" stroke="#483027" stroke-width="2"/>
+<path d="M770 545V765" class="zero"/>
+<path class="guide" d="M798 575H831L852 536H910M863 606H910M874 688H910M764 748H910"/>
+<text x="920" y="542">+28 рама</text>
+<text x="920" y="612">+93 ставня</text>
+<text x="920" y="693">+104 носик со скосом</text>
+<text x="920" y="755">−6 ригель</text>
+<text x="40" y="815" class="small">D37   /   Размеры пробные (F). При J = 0 оси совмещаются. Торец рисуй там, где балка выходит к улице.</text>
+</svg>

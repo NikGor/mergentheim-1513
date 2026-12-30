@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <rect x="4" y="4" width="88" height="88" rx="21" fill="#171b20"/>
+  <rect x="5" y="5" width="86" height="86" rx="20" fill="none" stroke="#ece6da" stroke-opacity=".14" stroke-width="2"/>
+  <!-- щит Немецкого ордена: белое поле, чёрный крест -->
+  <path d="M24 18h48v30c0 17-11 27-24 32-13-5-24-15-24-32z" fill="#efe9dc"/>
+  <path d="M42 18h12v19h18v12H54v30.5c-2 1-4 1.800-6 2.500-2-.700-4-1.500-6-2.500V49H24V37h18z" fill="#14161a"/>
+  <!-- отметка «ты здесь» -->
+  <circle cx="72" cy="72" r="15" fill="#171b20"/>
+  <circle cx="72" cy="72" r="11" fill="#d9573f"/>
+  <path d="M72 64.500l5.500 12.500L72 74l-5.500 3z" fill="#fbf6ea"/>
+</svg>

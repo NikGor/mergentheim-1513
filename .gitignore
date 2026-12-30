@@ -1,0 +1,62 @@
+# Открытый репозиторий: сначала закрыто всё, ниже перечислено то, что публикуется.
+# Остаются на компьютере автора: архив и кадры работы, сканы и чужие снимки,
+# модели и текстуры, карты и данные участков, задачи агентов, журнал решений.
+/*
+!/.gitignore
+!/README.md
+!/bilder/
+
+# Скиллы строительства
+!/.agents/
+!/.claude/
+/.claude/*
+!/.claude/skills
+
+# Руководства, на которые скиллы ссылаются
+!/docs/
+/docs/*
+!/docs/dev/
+/docs/dev/*
+!/docs/dev/*.md
+/docs/dev/bestand.md
+
+# Код построек и инструменты
+!/tools/
+/tools/*
+!/tools/heavy.sh
+!/tools/gpu.sh
+!/tools/kanten.py
+!/tools/kanten_joints.py
+!/tools/export_to_game.py
+!/tools/build_city.py
+!/tools/check_project.py
+!/tools/geo.py
+!/tools/spielreife/
+!/tools/stadtaufbau/
+/tools/stadtaufbau/city.json
+!/tools/vorschau.sh
+!/tools/vorschau/
+!/art/
+/art/**
+!/art/**/
+!/art/**/*.py
+!/art/**/*.gd
+!/art/**/*.sh
+!/art/**/*.gdshader
+!/art/**/*.gdshaderinc
+!/art/**/README.md
+/art/stadtmodell/
+/art/haeuser/
+/art/oede_burg/
+/art/schloss/schaf_sheet.py
+
+# Никогда
+.env
+.env.*
+__pycache__/
+*.pyc
+*.blend*
+*.glb
+*.log
+*.tmp
+.claude/settings.local.json
