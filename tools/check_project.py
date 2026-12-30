@@ -58,7 +58,7 @@ def main():
                 for a, b in LINK.findall(s):
                     t = unquote((a or b).split("#")[0].split("?")[0])
                     # README открытой копии ложится в её корень, ссылки считаются оттуда.
-                    base = ROOT if r.as_posix() == "tools/publish/README.md" and not t.startswith("bilder/") else p.parent
+                    base = ROOT if r.as_posix() == "tools/publish/README.md" and not t.startswith(("bilder/", "LICENSE")) else p.parent
                     if t and not re.match(r"[a-z]+:", t) and not (base / t).exists():
                         bad.append(f"битая ссылка: {r} -> {t}")
     for k, v in sorted(size.items(), key=lambda q: -q[1])[:8]:

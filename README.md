@@ -56,3 +56,7 @@ cp -r mergentheim-1513/.agents/skills/fachwerk-construction my-project/.claude/s
 ## Происхождение
 
 Тексты, скрипты и чертежи сделаны для проекта с помощью ИИ-агентов, часть текстур нарисована генератором изображений. На кадре города рельеф и привязка построек основаны на данных LGL-BW (2026), Datenlizenz Deutschland, Namensnennung, Version 2.0, www.lgl-bw.de, изменено.
+
+## Лицензия
+
+Код по лицензии [MIT](LICENSE), тексты и картинки по [CC BY 4.0](LICENSE-texts.md). Пользоваться и переделывать можно всем, с указанием автора.
